@@ -1,0 +1,22 @@
+env:
+  dt: 0.1
+  kT: 3.0      # thrust
+  kD: 0.015    # drag
+  cT: 0.0015   # throttle costs energy
+  
+  bounds: [[0,0],[100,100]]
+  goal: [90,90]
+  r_goal: 2.0
+  r_safe: 3.0
+  max_steps: 1000
+  n_obs: 6
+  obs_r: 3.0
+  seed: 42
+
+train:
+  timesteps: 40000      
+  lr: 0.0003
+  gamma: 0.995
+  batch_size: 256
+  n_steps: 2048
+  save_path: models/ppo_fqirl

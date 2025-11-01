@@ -1,0 +1,8 @@
+gymnasium==0.29.1
+numpy==1.26.4
+scipy==1.13.1
+matplotlib==3.9.0
+stable-baselines3==2.3.2
+torch>=2.1.0
+scikit-fuzzy==0.4.2
+pyyaml==6.0.2
